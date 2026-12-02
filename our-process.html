@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vivid Insights — How we work with you</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+
+  :root{
+    --bg: #15151A;
+    --bg-soft: #1A1A20;
+    --surface: #212127;
+    --surface-2: #28282F;
+    --line: rgba(255,255,255,0.10);
+    --line-strong: rgba(255,255,255,0.19);
+    --gold: #8B5CF6;
+    --gold-soft: #C4B5FD;
+    --gold-dim: #4C1D95;
+    --cream: #F4F5FA;
+    --text: #F2F2F5;
+    --muted: #AEAFB9;
+    --muted-dim: #797ba0;
+    --radius-lg: 28px;
+    --radius-md: 18px;
+    --radius-sm: 10px;
+    --display: 'Space Grotesk', sans-serif;
+    --body: 'Inter', sans-serif;
+    --mono: 'IBM Plex Mono', monospace;
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg); color:var(--text); font-family:var(--body); line-height:1.5;
+    -webkit-font-smoothing:antialiased; overflow-x:hidden;
+  }
+  body::before{
+    content:""; position:fixed; inset:0;
+    background:
+      radial-gradient(1100px 600px at 85% -10%, rgba(139,92,246,0.13), transparent 60%),
+      radial-gradient(900px 500px at 5% 10%, rgba(139,92,246,0.08), transparent 55%);
+    pointer-events:none; z-index:0;
+  }
+  a{color:inherit; text-decoration:none;}
+  section{position:relative; z-index:1;}
+  ::selection{background:var(--gold); color:#141208;}
+  .wrap{max-width:900px; margin:0 auto; padding:0 32px;}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--gold); outline-offset:3px; border-radius:6px;}
+
+  /* NAV */
+  header.nav-shell{position:sticky; top:18px; z-index:50; display:flex; justify-content:center; padding:0 20px;}
+  nav.pill{
+    width:100%; max-width:900px; background:rgba(28,28,33,0.75); backdrop-filter:blur(16px) saturate(140%);
+    -webkit-backdrop-filter:blur(16px) saturate(140%); border:1px solid var(--line-strong); border-radius:999px;
+    padding:10px 12px 10px 20px; display:flex; align-items:center; justify-content:space-between;
+    box-shadow:0 10px 40px rgba(0,0,0,0.35);
+  }
+  .brand{display:flex; align-items:center; gap:10px; font-family:var(--display); font-weight:600; font-size:16px;}
+  .brand .mark{width:18px; height:18px;}
+  .back-link{font-size:13.5px; color:var(--muted); display:flex; align-items:center; gap:6px;}
+  .back-link:hover{color:var(--gold-soft);}
+  .btn-cta{
+    background:var(--cream); color:#161409; font-weight:600; font-size:14px; padding:10px 18px;
+    border-radius:999px; display:inline-flex; align-items:center; gap:6px; transition:transform .18s ease;
+  }
+  .btn-cta:hover{transform:translateY(-1px);}
+
+  .btn-gold{
+    background:linear-gradient(180deg, var(--gold-soft), var(--gold)); color:#1E1033; font-weight:600; font-size:15px;
+    padding:14px 24px; border-radius:999px; display:inline-flex; align-items:center; gap:8px; transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .btn-gold:hover{transform:translateY(-2px); box-shadow:0 12px 30px rgba(139,92,246,0.28);}
+  .btn-outline{
+    border:1px solid var(--line-strong); color:var(--text); font-weight:500; font-size:15px;
+    padding:14px 22px; border-radius:999px; display:inline-flex; align-items:center; gap:8px; transition:border-color .18s ease, background .18s ease;
+  }
+  .btn-outline:hover{border-color:var(--gold-dim); background:rgba(139,92,246,0.06);}
+  .arrow-circle{width:20px; height:20px; border-radius:50%; background:var(--text); color:var(--bg); display:inline-flex; align-items:center; justify-content:center; font-size:11px;}
+
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:10px; font-family:var(--mono); font-size:12.5px;
+    letter-spacing:0.08em; text-transform:uppercase; color:var(--gold-soft); margin-bottom:18px;
+  }
+  .eyebrow .dot{width:6px; height:6px; border-radius:50%; background:var(--gold); display:inline-block;}
+
+  /* HERO */
+  .hero{padding:70px 0 30px; text-align:center;}
+  .hero .eyebrow{justify-content:center;}
+  h1.headline{
+    font-family:var(--display); font-weight:600; font-size:clamp(2.1rem, 4.4vw, 3.2rem);
+    line-height:1.1; letter-spacing:-0.01em; color:var(--cream); max-width:720px; margin:0 auto;
+  }
+  h1.headline .accent{color:var(--gold);}
+  .hero-sub{margin:20px auto 0; font-size:16.5px; color:var(--muted); max-width:520px; line-height:1.65;}
+  .hero-actions{display:flex; justify-content:center; gap:14px; margin-top:32px; flex-wrap:wrap;}
+
+  .section{padding:70px 0;}
+  .section-head{max-width:600px; margin:0 auto 50px; text-align:center;}
+  h2.section-title{
+    font-family:var(--display); font-weight:600; font-size:clamp(1.7rem, 3vw, 2.2rem); line-height:1.15; color:var(--cream);
+  }
+  .section-body{color:var(--muted); font-size:15.5px; margin-top:14px; line-height:1.7;}
+
+  /* TIMELINE */
+  .timeline{position:relative; padding-left:56px;}
+  .timeline::before{
+    content:""; position:absolute; left:19px; top:6px; bottom:6px; width:1px; background:var(--line-strong);
+  }
+  .tl-step{position:relative; padding-bottom:44px;}
+  .tl-step:last-child{padding-bottom:0;}
+  .tl-num{
+    position:absolute; left:-56px; top:0; width:40px; height:40px; border-radius:50%;
+    background:var(--surface); border:1px solid var(--line-strong); display:flex; align-items:center; justify-content:center;
+    font-family:var(--mono); font-size:13px; color:var(--gold-soft); z-index:1;
+  }
+  .tl-card{
+    background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-md); padding:22px 24px;
+    transition:border-color .25s ease, transform .25s ease;
+  }
+  .tl-card:hover{border-color:var(--gold-dim); transform:translateX(2px);}
+  .tl-card h3{font-family:var(--display); font-size:18px; font-weight:600; margin-bottom:8px;}
+  .tl-card p{font-size:14.5px; color:var(--muted); line-height:1.65;}
+  .tl-role{
+    display:inline-flex; align-items:center; gap:6px; font-family:var(--mono); font-size:11px;
+    letter-spacing:0.05em; text-transform:uppercase; color:var(--gold-soft); background:rgba(139,92,246,0.1);
+    padding:4px 10px; border-radius:999px; margin-top:12px;
+  }
+  @media (max-width:640px){
+    .timeline{padding-left:44px;}
+    .tl-num{left:-44px; width:32px; height:32px; font-size:11.5px;}
+  }
+
+  /* CTA */
+  .cta-section{
+    background:var(--surface); border:1px solid var(--line); border-radius:36px; margin:0 20px; padding:60px 40px;
+    text-align:center; position:relative; overflow:hidden;
+  }
+  .cta-section::before{
+    content:""; position:absolute; inset:0; background:radial-gradient(600px 300px at 50% 0%, rgba(139,92,246,0.12), transparent 70%);
+  }
+  .cta-section h2{font-family:var(--display); font-size:clamp(1.6rem, 3.2vw, 2.2rem); font-weight:600; position:relative;}
+  .cta-section .section-body{max-width:440px; margin:14px auto 26px; position:relative;}
+  .cta-actions{display:flex; justify-content:center; gap:14px; position:relative; flex-wrap:wrap;}
+
+  footer{padding:50px 0 40px; text-align:center;}
+  footer p{font-size:12.5px; color:var(--muted-dim);}
+
+  .reveal{opacity:0; transform:translateY(16px); transition:opacity .6s ease, transform .6s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+  @media (prefers-reduced-motion: reduce){ .reveal{opacity:1; transform:none; transition:none;} }
+
+</style>
+</head>
+<body>
+
+<header class="nav-shell">
+  <nav class="pill">
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 24 24" fill="none"><path d="M12 2 L13.6 9.2 L20.8 8 L14.6 12 L20.8 16 L13.6 14.8 L12 22 L10.4 14.8 L3.2 16 L9.4 12 L3.2 8 L10.4 9.2 Z" fill="#8B5CF6"/></svg>
+      Vivid Insights
+    </div>
+    <a href="for-organisations.html" class="back-link">← For organisations</a>
+    <a href="mailto:info@vividinsights.se" class="btn-cta">Book a call ↗</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow"><span class="dot"></span> How we work with you</div>
+    <h1 class="headline">From the first hello to <span class="accent">going live</span>, we're with you the whole way.</h1>
+    <p class="hero-sub">We run it the same way for every client, so you always know what's coming next.</p>
+    <div class="hero-actions">
+      <a href="mailto:info@vividinsights.se" class="btn-gold">Book a call <span class="arrow-circle">↗</span></a>
+      <a href="#steps" class="btn-outline">See the process</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="steps">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><span class="dot"></span> The process</div>
+      <h2 class="section-title">Six steps, start to finish.</h2>
+      <p class="section-body">You'll always know who you're talking to and what's next.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-step reveal">
+        <div class="tl-num">01</div>
+        <div class="tl-card">
+          <h3>Book a call</h3>
+          <p>David and Victoria walk you through your demo.</p>
+          <div class="tl-role">David & Victoria — client contact</div>
+        </div>
+      </div>
+
+      <div class="tl-step reveal">
+        <div class="tl-num">02</div>
+        <div class="tl-card">
+          <h3>We storyboard it together</h3>
+          <p>Sena and Hilina lead the storyboard with your team, mapping every decision before any code.</p>
+          <div class="tl-role">Sena & Hilina — storyboard creation</div>
+        </div>
+      </div>
+
+      <div class="tl-step reveal">
+        <div class="tl-num">03</div>
+        <div class="tl-card">
+          <h3>Integration</h3>
+          <p>Data, docs, tool access, whatever's useful. We'll only ask for what actually helps.</p>
+        </div>
+      </div>
+
+      <div class="tl-step reveal">
+        <div class="tl-num">04</div>
+        <div class="tl-card">
+          <h3>We build</h3>
+          <p>You don't need to worry about the technical side. Lisan and Mahi handle production and turn the storyboard into a working system.</p>
+          <div class="tl-role">Lisan & Mahi — production</div>
+        </div>
+      </div>
+
+      <div class="tl-step reveal">
+        <div class="tl-num">05</div>
+        <div class="tl-card">
+          <h3>We iterate together</h3>
+          <p>You test it, we adjust it. Nothing goes live until it fits.</p>
+        </div>
+      </div>
+
+      <div class="tl-step reveal">
+        <div class="tl-num">06</div>
+        <div class="tl-card">
+          <h3>Go live, and we stay close</h3>
+          <p>Your solution runs on its own. Hosting continues on a simple monthly subscription, and we stay close after, not just during.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact" style="padding-top:10px;">
+  <div class="cta-section reveal">
+    <div class="eyebrow" style="justify-content:center;"><span class="dot"></span> Ready when you are</div>
+    <h2>Let's start with a call.</h2>
+    <p class="section-body">Tell us what you're stuck on. We'll take it from there.</p>
+    <div class="cta-actions">
+      <a href="mailto:info@vividinsights.se" class="btn-gold">Book a call <span class="arrow-circle">↗</span></a>
+      <a href="./" class="btn-outline">Back to Vivid Insights</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Vivid Insights.</p>
+</footer>
+
+<script>
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:0.12});
+  revealEls.forEach(el=>io.observe(el));
+</script>
+
+</body>
+</html>
